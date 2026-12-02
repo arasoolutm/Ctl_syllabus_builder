@@ -216,6 +216,9 @@ Accessibility Resource Center — Student Success Center, 206-209 Clement Hall, 
 Student Health and Counseling Services — utm.edu/departments/shcs/
 Counseling walk-in hours: Monday through Friday, 10:00 a.m. to 2:00 p.m.
 
+Uwill Teletherapy Services
+Fully online and regional center students have free, 24/7 access to licensed therapists, crisis support, and wellness resources. Create your profile at app.uwill.com using your UTM email.
+
 College can be a demanding stretch, and asking for help early is a normal part of getting through it. These offices exist for exactly that.`,
   },
   crisis: {
